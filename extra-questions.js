@@ -77,7 +77,7 @@ window.extraKrillionRounds = [
   ["Name a creature you might find under a rock","Worm|Ant|Spider","Slug|Beetle","Snail","Salamander","Velvet worm"],
   ["Name an animal that leaves tracks in snow","Dog|Cat|Rabbit","Deer|Fox","Bird","Moose","Wolverine"],
   ["Name an animal with stripes","Zebra|Tiger|Skunk","Chipmunk|Bumblebee","Clownfish","Striped hyena","Zebra duiker"],
-  ["Name an animal with a shell","Turtle|Snail|Tortoise","Crab|Clam","Lobster","Nautilus","Chiton"],
+  ["Name an animal with a shell","Turtle|Snail|Tortoise","Crab|Clam","Armadillo|Lobster","Nautilus","Chiton"],
   ["Name something you see at a concert","Stage|Band|Microphone","Guitar|Crowd","Lights","Set list","Theremin"],
   ["Name something you bring to a sports game","Ticket|Jersey|Hat","Foam finger|Snacks","Binoculars","Face paint","Cowbell"],
   ["Name something used to play soccer","Ball|Cleats|Goal","Shin guards|Jersey","Whistle","Goalie gloves","Jabulani"],

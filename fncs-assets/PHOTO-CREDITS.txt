@@ -1,0 +1,25 @@
+Player portrait image credits for fncs.html
+
+These unmodified local WebP portraits were provided by FantaFort's player
+profile image delivery and are credited there to the original sources below.
+
+Peter “Peterbot” Kata — photo by Michal Konkol via Liquipedia Fortnite.
+Miguel “Pollo” Moreno — photo by Michal Konkol via Liquipedia Fortnite.
+Joshua “Cold” Butler — photo by Michal Konkol via Liquipedia Fortnite.
+Harry “Veno” Pearson — photo by Michal Konkol via Liquipedia Fortnite.
+Cody “Clix” Conrod — photo by Michal Konkol via Liquipedia Fortnite.
+Thomas “Th0masHD” Davidsen — photo by Liquipedia Fortnite contributors.
+
+The credits page identifies these portraits as licensed CC BY-SA 3.0.
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image source and full credits: https://fantafort.com/credits
+
+Portrait files:
+  peterbot.webp
+  pollo.webp
+  cold.webp
+  veno.webp
+  clix.webp
+  thomas.webp
+
+The fan-made FNCS Draft game is not affiliated with or endorsed by Epic Games.

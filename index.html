@@ -67,6 +67,14 @@
     .play-link { flex:none;color:#171329;background:var(--lime);padding:12px 16px;border-radius:12px;font-size:13px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:9px;transition:transform .2s }
     .play-link:hover { transform:translateY(-2px) }
     .play-link svg { width:15px;height:15px }
+    .fncs-art { background:radial-gradient(circle at 50% 40%,#8d45ff,#20234d 66%,#141627);color:#fff }
+    .fncs-art:before { border-color:#ffe27c66;transform:scaleY(.58) rotate(28deg) }
+    .fncs-art:after { border-color:#70dcff55;transform:scaleY(.58) rotate(-28deg) }
+    .fncs-art strong { position:relative;z-index:1;font:900 29px 'Space Grotesk',sans-serif;letter-spacing:3px;text-shadow:0 4px 20px #090a1a }
+    .fncs-game-card { position:relative }
+    .fncs-warning { position:absolute;z-index:2;top:15px;left:50%;transform:translate(-50%,-6px);padding:9px 12px;border:1px solid #ffcf6899;border-radius:999px;background:#101124ed;color:#ffe09a;font-size:12px;font-weight:800;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;box-shadow:0 8px 24px #0007 }
+    .fncs-game-card:hover .fncs-warning,.fncs-game-card:focus-within .fncs-warning { opacity:1;transform:translate(-50%,0) }
+    @media(hover:none) { .fncs-warning { top:10px;left:auto;right:10px;transform:none;opacity:1;font-size:10px;padding:7px 9px } }
     .game-info h3 { margin:7px 0;font-family:'Space Grotesk',sans-serif;font-size:22px;letter-spacing:-.5px }
     .game-info p { color:var(--muted);margin:0;font-size:13px;line-height:1.55;max-width:430px }
     .play-link { flex:none;color:#171329;background:var(--lime);padding:12px 16px;border:0;border-radius:12px;font:800 13px 'DM Sans',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:transform .2s }
@@ -235,31 +243,19 @@
         <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 9.5h10a4.5 4.5 0 0 1 4.35 5.66l-.4 1.5a2.5 2.5 0 0 1-4.15 1.17L14.5 15.8h-5l-2.3 2.03a2.5 2.5 0 0 1-4.15-1.17l-.4-1.5A4.5 4.5 0 0 1 7 9.5Z" stroke="white" stroke-width="1.7"/><path d="M7.5 12v4M5.5 14h4M16.5 13h.01M18.5 15h.01" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg></span>
         <span>Kaden Levensky's<br>Unblocked Website</span>
       </a>
-      <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#library">Library</a><a href="#about">About</a></nav>
-      <div class="status"><span class="dot"></span> Your play space</div>
+      <nav aria-label="Main navigation"><a href="#library">Library</a></nav>
     </header>
     <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <div class="eyebrow">A little corner of the internet</div>
-          <h1 id="hero-title">Ready for a<br><span>quick break?</span></h1>
-          <p class="intro">Welcome to Kaden Levensky's Unblocked Website — a bright, easygoing place made for fun, curiosity, and a little friendly competition.</p>
-          <div class="actions">
-            <a class="button primary" href="#library">Explore the site <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="button secondary" href="#about">What's this? <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M9.7 9a2.4 2.4 0 1 1 4.3 1.45c-.9 1.05-2 1.25-2 2.8M12 16.5h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
-          </div>
-        </div>
-        <div class="art" aria-label="Decorative illustration of a game controller" role="img">
-          <div class="orb"></div><span class="spark s1">✦</span><span class="spark s2">✧</span>
-          <div class="console"><div class="screen"><svg viewBox="0 0 64 64" fill="none"><path d="M13 39c-1.7 0-3-1.4-2.7-3.1l2.6-14.3A5 5 0 0 1 17.8 17h28.4a5 5 0 0 1 4.9 4.6l2.6 14.3a2.8 2.8 0 0 1-4.6 2.6L42 31H22l-7.1 7.5a2.7 2.7 0 0 1-1.9.5Z" fill="#17352f"/><path d="M22 21v8m-4-4h8M42 23h.01M47 27h.01" stroke="#c9ff70" stroke-width="3" stroke-linecap="round"/><path d="m27 42 5-6 5 6" stroke="#17352f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
-          <div class="float-tag tag-one">✦ &nbsp; Your next favorite spot</div><div class="float-tag tag-two">Made for good breaks&nbsp; ☺</div>
-        </div>
-      </section>
       <section id="library" aria-labelledby="library-title">
         <div class="section-head"><h2 id="library-title">The Library</h2><p>A fresh start, ready for what's next.</p></div>
         <article class="game-card">
           <div class="game-art krillion-art" aria-hidden="true"><span class="mini-sub">▰</span><span class="mini-bubble">· · ·</span></div>
           <div class="game-info"><div><div class="game-tag">Unlimited dive · 7 prompts</div><h3>Krillion</h3><p>One answer per prompt. Rarer answers earn more points and send you farther down.</p></div><button class="play-link" id="startGame" type="button">Dive in <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 10 7-10 7V5Z" fill="currentColor"/></svg></button></div>
+        </article>
+        <article class="game-card fncs-game-card" style="margin-top:16px" title="Buggy, still in development">
+          <span class="fncs-warning" role="note">Buggy, still in development</span>
+          <div class="game-art fncs-art" aria-hidden="true"><strong>FNCS</strong></div>
+          <div class="game-info"><div><div class="game-tag">Build a trio · pick a drop · play finals</div><h3>FNCS Draft</h3><p>Draft a squad of Fortnite pros, claim a landing spot, and run a full simulated Grand Finals.</p></div><a class="play-link" href="./fncs.html">Open Draft <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 10 7-10 7V5Z" fill="currentColor"/></svg></a></div>
         </article>
         <section class="kr-game" id="quiz" aria-label="Krillion unlimited dive" aria-live="polite" hidden>
           <div class="kr-hud">
@@ -286,9 +282,7 @@
           <div class="kr-help" id="helpPanel" hidden><button id="closeHelp" aria-label="Close help">×</button><strong>HOW TO PLAY</strong><p>Each dive has seven prompts. Type one answer before the 25-second clock runs out. Rare answers score more points and sink deeper. If your answer is autocorrected, submit it again to confirm.</p><button id="helpOkay">GOT IT</button></div>
         </section>
       </section>
-      <section id="about" style="padding-top:34px"><div class="section-head"><h2>A space to explore</h2></div><p style="color:#a9abc6;line-height:1.7;max-width:720px;margin:0">This is Kaden's personal corner of the web. Take a look around, enjoy the design, and remember to follow the rules for whatever network you're using.</p></section>
     </main>
-    <footer><span>© 2026 <strong>Kaden Levensky's Unblocked Website</strong></span><span>Take a break. Be kind. Have fun.</span></footer>
   </div>
   <script src="./extra-questions.js"></script>
   <script src="./answer-expansions.js"></script>
